@@ -1,0 +1,51 @@
+// Cedar schema for wtf.gg authorization model
+// Defines entity types, attributes, and action hierarchy
+
+namespace wtf {
+    // Principal types
+    entity User {
+        email: String,
+        roles: Set<String>,
+        organization: String,
+        verified: Bool,
+    };
+
+    entity ServiceAccount {
+        email: String,
+        type: String,
+        organization: String,
+    };
+
+    // Resource types
+    entity Service {
+        name: String,
+        namespace: String,
+        domain: String,
+    };
+
+    entity Resource {
+        service: Service,
+        path: String,
+    };
+
+    // Actions
+    action read appliesTo {
+        principal: [User, ServiceAccount],
+        resource: [Service, Resource]
+    };
+
+    action write appliesTo {
+        principal: [User, ServiceAccount],
+        resource: [Service, Resource]
+    };
+
+    action delete appliesTo {
+        principal: [User, ServiceAccount],
+        resource: [Service, Resource]
+    };
+
+    action modify appliesTo {
+        principal: [User, ServiceAccount],
+        resource: [Service, Resource]
+    };
+}

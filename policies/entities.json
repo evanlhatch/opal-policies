@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "uid": {
+        "type": "Service",
+        "id": "umami"
+      },
+      "attrs": {
+        "name": "Umami Analytics",
+        "namespace": "umami",
+        "domain": "umami.wtf.gg"
+      },
+      "parents": []
+    },
+    {
+      "uid": {
+        "type": "Service",
+        "id": "formbricks"
+      },
+      "attrs": {
+        "name": "Formbricks Survey",
+        "namespace": "formbricks",
+        "domain": "formbricks.wtf.gg"
+      },
+      "parents": []
+    },
+    {
+      "uid": {
+        "type": "Service",
+        "id": "pomerium"
+      },
+      "attrs": {
+        "name": "Pomerium Proxy",
+        "namespace": "pomerium",
+        "domain": "authenticate.wtf.gg"
+      },
+      "parents": []
+    },
+    {
+      "uid": {
+        "type": "Action",
+        "id": "read"
+      },
+      "attrs": {
+        "description": "Read access to resources"
+      },
+      "parents": []
+    },
+    {
+      "uid": {
+        "type": "Action",
+        "id": "write"
+      },
+      "attrs": {
+        "description": "Write/modify resources"
+      },
+      "parents": []
+    },
+    {
+      "uid": {
+        "type": "Action",
+        "id": "delete"
+      },
+      "attrs": {
+        "description": "Delete resources"
+      },
+      "parents": []
+    }
+  ]
+}
